@@ -1,0 +1,10 @@
+Script Grow a Garden Dupe
+
+contenido del script:
+
+Dupe Pets🦝
+dupe Eggs🥚
+Dupe Seeds🌱
+
+Script:
+loadstring(game:HttpGet("https://raw.githubusercontent.com/LJZG3XP/Grow-A-Garden-Dupev2/refs/heads/main/By-ljzg"))()
